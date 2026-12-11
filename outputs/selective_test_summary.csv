@@ -1,0 +1,2 @@
+threshold,total_images,accepted_images,rejected_images,coverage,selective_accuracy,overall_accuracy,rejection_rate
+0.63,379,341,38,0.899736147757256,0.8914956011730205,0.8654353562005277,0.10026385224274406

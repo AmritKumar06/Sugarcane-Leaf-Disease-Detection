@@ -1,0 +1,10 @@
+[
+    {
+        "confidence_threshold":0.63,
+        "target_accuracy":0.9,
+        "validation_accuracy_accepted":0.9011976048,
+        "validation_coverage":0.8835978836,
+        "validation_samples":378,
+        "num_passes":10
+    }
+]

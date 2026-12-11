@@ -1,0 +1,380 @@
+actual_class,predicted_class,confidence,correct,accepted,status
+Mosaic,Mosaic,0.9363307952880859,True,True,Reliable
+Healthy,Healthy,0.9999542236328125,True,True,Reliable
+Healthy,Healthy,0.9964474439620972,True,True,Reliable
+Redrot,Rust,0.7428922653198242,False,True,Reliable
+Mosaic,Mosaic,0.989043116569519,True,True,Reliable
+Rust,Mosaic,0.7998069524765015,False,True,Reliable
+Healthy,Healthy,0.9922350645065308,True,True,Reliable
+Mosaic,Mosaic,0.5724353790283203,True,False,Manual Verification
+Rust,Rust,0.9946165084838867,True,True,Reliable
+Healthy,Healthy,0.9825619459152222,True,True,Reliable
+Rust,Rust,0.9999793171882629,True,True,Reliable
+Rust,Rust,0.9932023882865906,True,True,Reliable
+Rust,Mosaic,0.8804241418838501,False,True,Reliable
+Healthy,Healthy,0.9987981915473938,True,True,Reliable
+Redrot,Rust,0.47870415449142456,False,False,Manual Verification
+Yellow,Yellow,0.5095645785331726,True,False,Manual Verification
+Redrot,Redrot,0.9826634526252747,True,True,Reliable
+Rust,Redrot,0.6429659128189087,False,True,Reliable
+Rust,Rust,0.9977189898490906,True,True,Reliable
+Mosaic,Mosaic,0.8469048738479614,True,True,Reliable
+Mosaic,Mosaic,0.9937120676040649,True,True,Reliable
+Healthy,Healthy,0.8308528661727905,True,True,Reliable
+Mosaic,Mosaic,0.8651270866394043,True,True,Reliable
+Yellow,Yellow,0.9996247291564941,True,True,Reliable
+Rust,Rust,0.999466598033905,True,True,Reliable
+Rust,Rust,0.9996393322944641,True,True,Reliable
+Yellow,Yellow,0.7672285437583923,True,True,Reliable
+Yellow,Yellow,0.9970388412475586,True,True,Reliable
+Redrot,Redrot,0.9922612309455872,True,True,Reliable
+Healthy,Healthy,0.9539728164672852,True,True,Reliable
+Redrot,Redrot,0.9985020756721497,True,True,Reliable
+Mosaic,Mosaic,0.9999400973320007,True,True,Reliable
+Rust,Rust,0.9958603978157043,True,True,Reliable
+Redrot,Redrot,0.7357056736946106,True,True,Reliable
+Redrot,Redrot,0.8047360181808472,True,True,Reliable
+Yellow,Mosaic,0.8647708892822266,False,True,Reliable
+Rust,Rust,0.8609679341316223,True,True,Reliable
+Yellow,Yellow,0.5251998901367188,True,False,Manual Verification
+Yellow,Yellow,0.9774380922317505,True,True,Reliable
+Healthy,Healthy,0.9992126226425171,True,True,Reliable
+Rust,Redrot,0.7310117483139038,False,True,Reliable
+Redrot,Redrot,0.6596912145614624,True,True,Reliable
+Healthy,Healthy,0.975010097026825,True,True,Reliable
+Mosaic,Mosaic,0.8450419306755066,True,True,Reliable
+Rust,Rust,0.9845349192619324,True,True,Reliable
+Redrot,Redrot,0.991348147392273,True,True,Reliable
+Rust,Rust,0.9338167905807495,True,True,Reliable
+Yellow,Yellow,0.9975482821464539,True,True,Reliable
+Mosaic,Mosaic,0.988152027130127,True,True,Reliable
+Yellow,Mosaic,0.9982954859733582,False,True,Reliable
+Rust,Rust,0.9881654977798462,True,True,Reliable
+Yellow,Yellow,0.9877804517745972,True,True,Reliable
+Redrot,Mosaic,0.8240306973457336,False,True,Reliable
+Yellow,Yellow,0.9905917048454285,True,True,Reliable
+Rust,Rust,0.9989178776741028,True,True,Reliable
+Healthy,Healthy,0.8955571055412292,True,True,Reliable
+Redrot,Mosaic,0.9818016290664673,False,True,Reliable
+Yellow,Yellow,0.8197105526924133,True,True,Reliable
+Mosaic,Mosaic,0.8949763178825378,True,True,Reliable
+Yellow,Yellow,0.9987330436706543,True,True,Reliable
+Rust,Rust,0.808944582939148,True,True,Reliable
+Mosaic,Mosaic,0.9998701214790344,True,True,Reliable
+Redrot,Healthy,0.4345874786376953,False,False,Manual Verification
+Healthy,Healthy,0.9999984502792358,True,True,Reliable
+Mosaic,Mosaic,0.9997919201850891,True,True,Reliable
+Redrot,Redrot,0.6271988749504089,True,False,Manual Verification
+Healthy,Healthy,0.9948946833610535,True,True,Reliable
+Rust,Rust,0.997611403465271,True,True,Reliable
+Rust,Rust,0.6086578369140625,True,False,Manual Verification
+Yellow,Yellow,0.9917482137680054,True,True,Reliable
+Rust,Rust,0.9981284141540527,True,True,Reliable
+Yellow,Mosaic,0.9882460832595825,False,True,Reliable
+Rust,Redrot,0.9527867436408997,False,True,Reliable
+Healthy,Healthy,0.9995911717414856,True,True,Reliable
+Redrot,Redrot,0.9861668348312378,True,True,Reliable
+Healthy,Healthy,0.9914835095405579,True,True,Reliable
+Healthy,Healthy,0.9988716840744019,True,True,Reliable
+Healthy,Healthy,0.9980273246765137,True,True,Reliable
+Yellow,Yellow,0.9743509292602539,True,True,Reliable
+Redrot,Redrot,0.9805710911750793,True,True,Reliable
+Mosaic,Mosaic,0.9496101140975952,True,True,Reliable
+Redrot,Redrot,0.5216599702835083,True,False,Manual Verification
+Mosaic,Mosaic,0.978343665599823,True,True,Reliable
+Yellow,Mosaic,0.9991329908370972,False,True,Reliable
+Yellow,Yellow,0.9799038767814636,True,True,Reliable
+Redrot,Mosaic,0.6253998875617981,False,False,Manual Verification
+Rust,Redrot,0.6418198943138123,False,True,Reliable
+Rust,Rust,0.5478121638298035,True,False,Manual Verification
+Yellow,Yellow,0.9942095875740051,True,True,Reliable
+Healthy,Healthy,0.5094055533409119,True,False,Manual Verification
+Yellow,Yellow,0.846737265586853,True,True,Reliable
+Redrot,Yellow,0.7761877775192261,False,True,Reliable
+Healthy,Healthy,0.9999911189079285,True,True,Reliable
+Rust,Rust,0.9997844696044922,True,True,Reliable
+Rust,Rust,0.994829535484314,True,True,Reliable
+Redrot,Redrot,0.9299517869949341,True,True,Reliable
+Yellow,Yellow,0.9982390403747559,True,True,Reliable
+Rust,Rust,0.4189651608467102,True,False,Manual Verification
+Healthy,Healthy,0.999968409538269,True,True,Reliable
+Mosaic,Mosaic,0.9997199177742004,True,True,Reliable
+Healthy,Healthy,0.9963027238845825,True,True,Reliable
+Healthy,Healthy,0.9973088502883911,True,True,Reliable
+Healthy,Healthy,0.9913005828857422,True,True,Reliable
+Yellow,Yellow,0.9383133053779602,True,True,Reliable
+Yellow,Yellow,0.9998868703842163,True,True,Reliable
+Yellow,Yellow,0.6638442277908325,True,True,Reliable
+Mosaic,Mosaic,0.9816876649856567,True,True,Reliable
+Redrot,Redrot,0.9571569561958313,True,True,Reliable
+Rust,Rust,0.6108672022819519,True,False,Manual Verification
+Healthy,Healthy,0.9969797134399414,True,True,Reliable
+Yellow,Yellow,0.9775290489196777,True,True,Reliable
+Mosaic,Mosaic,0.5957468152046204,True,False,Manual Verification
+Rust,Rust,0.9967442750930786,True,True,Reliable
+Redrot,Redrot,0.9850252866744995,True,True,Reliable
+Healthy,Mosaic,0.6287403106689453,False,False,Manual Verification
+Redrot,Redrot,0.9353996515274048,True,True,Reliable
+Mosaic,Mosaic,0.7851579785346985,True,True,Reliable
+Mosaic,Mosaic,0.9121133685112,True,True,Reliable
+Redrot,Redrot,0.920648455619812,True,True,Reliable
+Redrot,Redrot,0.988861083984375,True,True,Reliable
+Healthy,Healthy,0.9996896982192993,True,True,Reliable
+Mosaic,Mosaic,0.9990426301956177,True,True,Reliable
+Rust,Rust,0.9903691411018372,True,True,Reliable
+Mosaic,Mosaic,0.9977653622627258,True,True,Reliable
+Rust,Rust,0.9915955662727356,True,True,Reliable
+Mosaic,Mosaic,0.9987878799438477,True,True,Reliable
+Healthy,Healthy,0.9999971389770508,True,True,Reliable
+Redrot,Redrot,0.8567194938659668,True,True,Reliable
+Healthy,Healthy,0.9999769330024719,True,True,Reliable
+Redrot,Redrot,0.983291745185852,True,True,Reliable
+Rust,Mosaic,0.6602319478988647,False,True,Reliable
+Healthy,Healthy,0.9962733387947083,True,True,Reliable
+Redrot,Redrot,0.9998522996902466,True,True,Reliable
+Yellow,Yellow,0.9999650120735168,True,True,Reliable
+Healthy,Healthy,0.9685538411140442,True,True,Reliable
+Yellow,Yellow,0.9878268241882324,True,True,Reliable
+Yellow,Yellow,0.9996787905693054,True,True,Reliable
+Yellow,Yellow,0.9909130334854126,True,True,Reliable
+Redrot,Redrot,0.858813464641571,True,True,Reliable
+Mosaic,Mosaic,0.9956575632095337,True,True,Reliable
+Rust,Rust,0.9945252537727356,True,True,Reliable
+Rust,Rust,0.37472882866859436,True,False,Manual Verification
+Healthy,Healthy,0.9995000958442688,True,True,Reliable
+Redrot,Redrot,0.9579554796218872,True,True,Reliable
+Yellow,Yellow,0.9140194654464722,True,True,Reliable
+Rust,Rust,0.9999984502792358,True,True,Reliable
+Mosaic,Rust,0.7462599873542786,False,True,Reliable
+Healthy,Healthy,0.9996039271354675,True,True,Reliable
+Mosaic,Mosaic,0.9186394810676575,True,True,Reliable
+Redrot,Redrot,0.9114826321601868,True,True,Reliable
+Redrot,Redrot,0.9944251775741577,True,True,Reliable
+Healthy,Healthy,0.9046519994735718,True,True,Reliable
+Redrot,Redrot,0.9953497648239136,True,True,Reliable
+Rust,Rust,0.9998748898506165,True,True,Reliable
+Yellow,Healthy,0.6259593963623047,False,False,Manual Verification
+Redrot,Redrot,0.9944894909858704,True,True,Reliable
+Healthy,Healthy,0.9992893934249878,True,True,Reliable
+Healthy,Healthy,0.9999591708183289,True,True,Reliable
+Healthy,Healthy,0.9944389462471008,True,True,Reliable
+Yellow,Yellow,0.9385879635810852,True,True,Reliable
+Yellow,Yellow,0.5595661997795105,True,False,Manual Verification
+Mosaic,Healthy,0.5349413156509399,False,False,Manual Verification
+Rust,Mosaic,0.9201821088790894,False,True,Reliable
+Redrot,Redrot,0.9999138712882996,True,True,Reliable
+Yellow,Yellow,0.9830588102340698,True,True,Reliable
+Healthy,Yellow,0.6997529864311218,False,True,Reliable
+Yellow,Yellow,0.9999940991401672,True,True,Reliable
+Redrot,Redrot,0.9933491945266724,True,True,Reliable
+Redrot,Yellow,0.5917924046516418,False,False,Manual Verification
+Rust,Rust,0.8640385866165161,True,True,Reliable
+Rust,Mosaic,0.837104320526123,False,True,Reliable
+Yellow,Mosaic,0.6317448019981384,False,True,Reliable
+Redrot,Redrot,0.45803698897361755,True,False,Manual Verification
+Healthy,Healthy,0.9940940737724304,True,True,Reliable
+Rust,Redrot,0.7410430312156677,False,True,Reliable
+Rust,Yellow,0.6621350049972534,False,True,Reliable
+Rust,Rust,0.5273927450180054,True,False,Manual Verification
+Mosaic,Mosaic,0.9986357688903809,True,True,Reliable
+Rust,Rust,0.9994648098945618,True,True,Reliable
+Mosaic,Mosaic,0.9224346876144409,True,True,Reliable
+Healthy,Healthy,0.9999592900276184,True,True,Reliable
+Healthy,Healthy,0.9963600039482117,True,True,Reliable
+Rust,Rust,0.9952836036682129,True,True,Reliable
+Redrot,Redrot,0.8627966046333313,True,True,Reliable
+Mosaic,Healthy,0.8230489492416382,False,True,Reliable
+Redrot,Redrot,0.9697175025939941,True,True,Reliable
+Mosaic,Mosaic,0.9990559816360474,True,True,Reliable
+Rust,Rust,0.9640440940856934,True,True,Reliable
+Healthy,Healthy,0.6931131482124329,True,True,Reliable
+Redrot,Redrot,0.7688471078872681,True,True,Reliable
+Redrot,Redrot,0.9955293536186218,True,True,Reliable
+Mosaic,Mosaic,0.9789547920227051,True,True,Reliable
+Healthy,Healthy,0.8483041524887085,True,True,Reliable
+Healthy,Healthy,0.9988393783569336,True,True,Reliable
+Healthy,Healthy,0.9988600611686707,True,True,Reliable
+Rust,Redrot,0.6757465600967407,False,True,Reliable
+Mosaic,Mosaic,0.9925292134284973,True,True,Reliable
+Yellow,Yellow,0.9768739938735962,True,True,Reliable
+Yellow,Yellow,0.7027285695075989,True,True,Reliable
+Healthy,Healthy,0.9865301251411438,True,True,Reliable
+Mosaic,Mosaic,0.567004382610321,True,False,Manual Verification
+Redrot,Redrot,0.979195773601532,True,True,Reliable
+Rust,Rust,0.9897057414054871,True,True,Reliable
+Yellow,Yellow,0.996468722820282,True,True,Reliable
+Healthy,Healthy,0.9999841451644897,True,True,Reliable
+Rust,Rust,0.9767163991928101,True,True,Reliable
+Healthy,Healthy,0.9999357461929321,True,True,Reliable
+Mosaic,Mosaic,0.745573878288269,True,True,Reliable
+Healthy,Healthy,0.9984052777290344,True,True,Reliable
+Rust,Rust,0.9990195035934448,True,True,Reliable
+Rust,Rust,0.997458815574646,True,True,Reliable
+Mosaic,Mosaic,0.9995198249816895,True,True,Reliable
+Healthy,Healthy,0.9948447346687317,True,True,Reliable
+Yellow,Yellow,0.9548646807670593,True,True,Reliable
+Rust,Rust,0.6358749866485596,True,True,Reliable
+Rust,Rust,0.9994866251945496,True,True,Reliable
+Mosaic,Mosaic,0.9928714036941528,True,True,Reliable
+Mosaic,Mosaic,0.9979756474494934,True,True,Reliable
+Healthy,Healthy,0.9420427083969116,True,True,Reliable
+Redrot,Redrot,0.8963240385055542,True,True,Reliable
+Yellow,Yellow,0.9079118967056274,True,True,Reliable
+Healthy,Healthy,0.9999914169311523,True,True,Reliable
+Healthy,Healthy,0.9999985694885254,True,True,Reliable
+Redrot,Redrot,0.9969350695610046,True,True,Reliable
+Mosaic,Rust,0.4938589930534363,False,False,Manual Verification
+Yellow,Yellow,0.9865690469741821,True,True,Reliable
+Yellow,Redrot,0.8768724203109741,False,True,Reliable
+Healthy,Healthy,0.9999507069587708,True,True,Reliable
+Healthy,Healthy,0.9996986389160156,True,True,Reliable
+Healthy,Healthy,0.9997275471687317,True,True,Reliable
+Rust,Rust,0.9986972808837891,True,True,Reliable
+Mosaic,Mosaic,0.9984046220779419,True,True,Reliable
+Yellow,Yellow,0.6999549865722656,True,True,Reliable
+Redrot,Redrot,0.8754361271858215,True,True,Reliable
+Yellow,Rust,0.9492228627204895,False,True,Reliable
+Yellow,Yellow,0.9823010563850403,True,True,Reliable
+Yellow,Yellow,0.9037803411483765,True,True,Reliable
+Rust,Rust,0.9970601797103882,True,True,Reliable
+Healthy,Healthy,0.9999531507492065,True,True,Reliable
+Rust,Rust,0.6061407327651978,True,False,Manual Verification
+Yellow,Yellow,0.9585992693901062,True,True,Reliable
+Yellow,Yellow,0.9999240040779114,True,True,Reliable
+Mosaic,Mosaic,0.8618402481079102,True,True,Reliable
+Healthy,Healthy,0.9496454000473022,True,True,Reliable
+Mosaic,Mosaic,0.9997888803482056,True,True,Reliable
+Mosaic,Mosaic,0.9945634007453918,True,True,Reliable
+Yellow,Yellow,0.9272200465202332,True,True,Reliable
+Mosaic,Mosaic,0.988959789276123,True,True,Reliable
+Redrot,Mosaic,0.5474411249160767,False,False,Manual Verification
+Healthy,Healthy,0.7644502520561218,True,True,Reliable
+Redrot,Redrot,0.9918692708015442,True,True,Reliable
+Yellow,Yellow,0.9695600271224976,True,True,Reliable
+Yellow,Redrot,0.5036218166351318,False,False,Manual Verification
+Yellow,Yellow,0.999992847442627,True,True,Reliable
+Healthy,Healthy,0.9972655177116394,True,True,Reliable
+Healthy,Healthy,0.9989968538284302,True,True,Reliable
+Healthy,Healthy,0.9619293212890625,True,True,Reliable
+Mosaic,Mosaic,0.9999996423721313,True,True,Reliable
+Redrot,Redrot,0.4751414656639099,True,False,Manual Verification
+Rust,Redrot,0.683407187461853,False,True,Reliable
+Healthy,Healthy,0.977347731590271,True,True,Reliable
+Redrot,Redrot,0.9900336265563965,True,True,Reliable
+Healthy,Healthy,0.9958325624465942,True,True,Reliable
+Mosaic,Mosaic,0.9977525472640991,True,True,Reliable
+Redrot,Redrot,0.7478989362716675,True,True,Reliable
+Healthy,Healthy,0.981078028678894,True,True,Reliable
+Mosaic,Mosaic,0.9730933904647827,True,True,Reliable
+Mosaic,Mosaic,0.8946312069892883,True,True,Reliable
+Mosaic,Mosaic,0.975757896900177,True,True,Reliable
+Redrot,Redrot,0.9512837529182434,True,True,Reliable
+Yellow,Yellow,0.7327643632888794,True,True,Reliable
+Rust,Rust,0.9291884303092957,True,True,Reliable
+Healthy,Healthy,0.9383996725082397,True,True,Reliable
+Redrot,Redrot,0.998971164226532,True,True,Reliable
+Yellow,Yellow,0.5556567311286926,True,False,Manual Verification
+Redrot,Redrot,0.8441318273544312,True,True,Reliable
+Mosaic,Mosaic,0.9999699592590332,True,True,Reliable
+Yellow,Yellow,0.9004100561141968,True,True,Reliable
+Mosaic,Healthy,0.9321830868721008,False,True,Reliable
+Mosaic,Mosaic,0.6900917291641235,True,True,Reliable
+Yellow,Yellow,0.36989426612854004,True,False,Manual Verification
+Mosaic,Mosaic,0.9996819496154785,True,True,Reliable
+Mosaic,Mosaic,0.9983452558517456,True,True,Reliable
+Healthy,Mosaic,0.967595100402832,False,True,Reliable
+Healthy,Healthy,0.9962812662124634,True,True,Reliable
+Rust,Redrot,0.431490957736969,False,False,Manual Verification
+Rust,Rust,0.9998449087142944,True,True,Reliable
+Rust,Rust,0.9497690200805664,True,True,Reliable
+Healthy,Healthy,0.9999909400939941,True,True,Reliable
+Rust,Rust,0.8930025100708008,True,True,Reliable
+Rust,Rust,0.9823083877563477,True,True,Reliable
+Healthy,Healthy,0.6590062975883484,True,True,Reliable
+Redrot,Redrot,0.9998854398727417,True,True,Reliable
+Rust,Rust,0.9984200596809387,True,True,Reliable
+Rust,Rust,0.9995934367179871,True,True,Reliable
+Mosaic,Healthy,0.6678262948989868,False,True,Reliable
+Redrot,Redrot,0.8436598777770996,True,True,Reliable
+Rust,Rust,0.9950307011604309,True,True,Reliable
+Rust,Rust,0.9994741678237915,True,True,Reliable
+Mosaic,Mosaic,0.996865451335907,True,True,Reliable
+Yellow,Yellow,0.808799147605896,True,True,Reliable
+Rust,Rust,0.7576929926872253,True,True,Reliable
+Mosaic,Mosaic,0.9953899383544922,True,True,Reliable
+Redrot,Redrot,0.9314570426940918,True,True,Reliable
+Redrot,Redrot,0.5874245762825012,True,False,Manual Verification
+Mosaic,Mosaic,0.9997895359992981,True,True,Reliable
+Mosaic,Mosaic,0.9972919225692749,True,True,Reliable
+Redrot,Mosaic,0.6982530951499939,False,True,Reliable
+Redrot,Redrot,0.9217316508293152,True,True,Reliable
+Healthy,Mosaic,0.6206625699996948,False,False,Manual Verification
+Yellow,Yellow,0.9562733769416809,True,True,Reliable
+Healthy,Healthy,0.9997506141662598,True,True,Reliable
+Healthy,Healthy,0.9755617380142212,True,True,Reliable
+Mosaic,Mosaic,0.9767107963562012,True,True,Reliable
+Rust,Rust,0.9987754821777344,True,True,Reliable
+Yellow,Yellow,0.9994615316390991,True,True,Reliable
+Yellow,Healthy,0.48936280608177185,False,False,Manual Verification
+Redrot,Redrot,0.8907235860824585,True,True,Reliable
+Healthy,Healthy,0.9996947050094604,True,True,Reliable
+Yellow,Yellow,0.7025035619735718,True,True,Reliable
+Redrot,Rust,0.7295604348182678,False,True,Reliable
+Redrot,Yellow,0.8857142329216003,False,True,Reliable
+Mosaic,Healthy,0.9657530784606934,False,True,Reliable
+Redrot,Redrot,0.8486011624336243,True,True,Reliable
+Yellow,Yellow,0.998877227306366,True,True,Reliable
+Yellow,Yellow,0.9989933967590332,True,True,Reliable
+Redrot,Redrot,0.9991810917854309,True,True,Reliable
+Yellow,Yellow,0.9164419174194336,True,True,Reliable
+Mosaic,Mosaic,0.8464344143867493,True,True,Reliable
+Mosaic,Healthy,0.9845698475837708,False,True,Reliable
+Yellow,Yellow,0.7326077818870544,True,True,Reliable
+Mosaic,Mosaic,0.6693955659866333,True,True,Reliable
+Healthy,Healthy,0.9820626974105835,True,True,Reliable
+Redrot,Redrot,0.9927970170974731,True,True,Reliable
+Yellow,Yellow,0.9885028600692749,True,True,Reliable
+Redrot,Redrot,0.9983779191970825,True,True,Reliable
+Yellow,Yellow,0.4796464443206787,True,False,Manual Verification
+Rust,Healthy,0.9396653175354004,False,True,Reliable
+Redrot,Redrot,0.9855836629867554,True,True,Reliable
+Redrot,Redrot,0.9710168838500977,True,True,Reliable
+Redrot,Redrot,0.9818462133407593,True,True,Reliable
+Redrot,Redrot,0.7714503407478333,True,True,Reliable
+Yellow,Yellow,0.9998599290847778,True,True,Reliable
+Redrot,Redrot,0.9932166337966919,True,True,Reliable
+Yellow,Yellow,0.8774469494819641,True,True,Reliable
+Redrot,Redrot,0.9116225242614746,True,True,Reliable
+Rust,Rust,0.9987004399299622,True,True,Reliable
+Mosaic,Mosaic,0.9256705045700073,True,True,Reliable
+Healthy,Healthy,0.9960846900939941,True,True,Reliable
+Yellow,Yellow,0.997052013874054,True,True,Reliable
+Redrot,Redrot,0.702865481376648,True,True,Reliable
+Rust,Rust,0.9999973177909851,True,True,Reliable
+Healthy,Healthy,0.9981926083564758,True,True,Reliable
+Mosaic,Mosaic,0.9792768359184265,True,True,Reliable
+Healthy,Healthy,0.9490588307380676,True,True,Reliable
+Rust,Rust,0.9872848391532898,True,True,Reliable
+Healthy,Healthy,0.9998506307601929,True,True,Reliable
+Rust,Rust,0.803409218788147,True,True,Reliable
+Redrot,Redrot,0.9959796667098999,True,True,Reliable
+Mosaic,Healthy,0.9871231317520142,False,True,Reliable
+Yellow,Yellow,0.9867453575134277,True,True,Reliable
+Redrot,Redrot,0.8503055572509766,True,True,Reliable
+Mosaic,Mosaic,0.7078105211257935,True,True,Reliable
+Yellow,Yellow,0.944731593132019,True,True,Reliable
+Redrot,Redrot,0.5075271725654602,True,False,Manual Verification
+Healthy,Healthy,0.9992058873176575,True,True,Reliable
+Yellow,Yellow,0.8757621645927429,True,True,Reliable
+Healthy,Healthy,0.9993063807487488,True,True,Reliable
+Yellow,Yellow,0.9530085325241089,True,True,Reliable
+Redrot,Mosaic,0.6174278855323792,False,False,Manual Verification
+Mosaic,Mosaic,0.9997235536575317,True,True,Reliable
+Yellow,Yellow,0.9039187431335449,True,True,Reliable
+Mosaic,Mosaic,0.9147292375564575,True,True,Reliable
+Rust,Rust,0.960854709148407,True,True,Reliable
+Rust,Rust,0.9999865293502808,True,True,Reliable
+Rust,Rust,0.9995430111885071,True,True,Reliable
+Redrot,Redrot,0.6102805137634277,True,False,Manual Verification
+Rust,Rust,0.9151406288146973,True,True,Reliable
+Rust,Rust,0.6906583309173584,True,True,Reliable

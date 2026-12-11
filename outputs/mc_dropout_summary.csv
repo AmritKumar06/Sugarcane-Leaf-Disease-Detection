@@ -1,0 +1,2 @@
+passes,test_accuracy,average_confidence,average_predictive_entropy,average_predictive_variance,average_mutual_information
+10,86.2796833773087,0.8962360984574522,0.2806912423883513,0.0007431994966746043,0.006890317177000525
